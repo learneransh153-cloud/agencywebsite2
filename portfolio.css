@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #f9f9f9;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.site-header, .site-footer {
+  background: #111;
+  color: white;
+  padding: 15px 0;
+}
+
+.site-header .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.main-nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.main-nav a.active {
+  border-bottom: 2px solid #4CC9F0;
+}
+
+.section {
+  padding: 40px 0;
+}
+
+.lead {
+  margin-bottom: 20px;
+}
+
+.portfolio-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter {
+  border: none;
+  padding: 8px 15px;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.filter.active, .filter:hover {
+  background: #4CC9F0;
+  color: white;
+}
+
+.portfolio-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.p-item {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.p-item:hover {
+  transform: translateY(-5px);
+}
+
+.p-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.p-item:hover img {
+  transform: scale(1.05);
+}
+
+.p-meta {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.p-meta a {
+  text-decoration: none;
+  color: #4CC9F0;
+  font-weight: bold;
+}

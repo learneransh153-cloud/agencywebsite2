@@ -1,0 +1,87 @@
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 80px 10%;
+  gap: 50px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.contact-info {
+  flex: 1;
+  color: #fff;
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info ul li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.social-links a {
+  margin-right: 10px;
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: var(--accent);
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #fff;
+}
+
+.contact-form {
+  flex: 1;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--accent);
+  padding: 12px;
+  margin-bottom: 15px;
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 150px;
+}
+
+.contact-form button {
+  background: var(--accent);
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  color: #000;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #fff;
+  color: var(--accent);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

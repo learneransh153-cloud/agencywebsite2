@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Visual Orbit — Portfolio</title>
+<link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html">Visual Orbit</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="contact.html" class="btn-ghost">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h1>Portfolio</h1>
+      <p class="lead">Click a category below or open any project for details.</p>
+
+      <div class="portfolio-filters">
+        <button class="filter active" data-cat="all">All</button>
+        <button class="filter" data-cat="logo">Logo</button>
+        <button class="filter" data-cat="packaging">Packaging</button>
+        <button class="filter" data-cat="web">Web</button>
+        <button class="filter" data-cat="ads">Ads</button>
+        <button class="filter" data-cat="shoots">Shoots</button>
+        <button class="filter" data-cat="social">Social</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <article class="p-item" data-cat="logo">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1200&auto=format&fit=crop" alt="logo">
+          <div class="p-meta"><h4>ChocoCrafters — Identity</h4><a href="#">View</a></div>
+        </article>
+
+        <article class="p-item" data-cat="packaging">
+          <img src="https://images.unsplash.com/photo-1600180758895-0d2ef5b48fd3?q=80&w=1200&auto=format&fit=crop" alt="pack">
+          <div class="p-meta"><h4>SnackLab — Packaging</h4><a href="#">View</a></div>
+        </article>
+
+        <article class="p-item" data-cat="web">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop" alt="web">
+          <div class="p-meta"><h4>Bean & Barrel — Site</h4><a href="#">View</a></div>
+        </article>
+
+        <article class="p-item" data-cat="ads">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop" alt="ads">
+          <div class="p-meta"><h4>Launch Campaign — Video Ads</h4><a href="#">View</a></div>
+        </article>
+
+        <article class="p-item" data-cat="shoots">
+          <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=1200&auto=format&fit=crop" alt="shoot">
+          <div class="p-meta"><h4>Product Shoot — Studio</h4><a href="#">View</a></div>
+        </article>
+
+        <article class="p-item" data-cat="social">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop" alt="social">
+          <div class="p-meta"><h4>Organic Grid — Social</h4><a href="#">View</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">© 2025 Visual Orbit</div>
+</footer>
+
+<script src="portfolio.js"></script>
+</body>
+</html>

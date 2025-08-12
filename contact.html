@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <!-- Header (common) -->
+  <header class="site-header">
+  <div class="container">
+    <a class="logo" href="home.css">Visual Orbit</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" class="btn-ghost">Contact</a>
+    </nav>
+  </div>
+</header>
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p>We would love to hear from you! Reach out through any of the methods below.</p>
+      <ul>
+        <li><strong>📍 Address:</strong> Your Street, Your City</li>
+        <li><strong>📞 Phone:</strong> +91 9876543210</li>
+        <li><strong>📧 Email:</strong> hello@youragency.com</li>
+      </ul>
+      <div class="social-links">
+        <a href="#">🌐</a>
+        <a href="#">📸</a>
+        <a href="#">💼</a>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <form action="send_mail.php" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer (common) -->
+  <footer class="site-footer">
+  <div class="container">
+    <div class="foot-left">© 2025 Visual Orbit</div>
+    <div class="foot-right">hello@visualorbit.com • <a href="https://wa.me/91XXXXXXXXXX" class="link">WhatsApp</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
